@@ -12,8 +12,8 @@ const char* ssid     = "********";
 const char* password = "********";
 
 // Telegram bot details
-String botToken = "8652179759:AAGSJxFp3uwhMjDXqc_rdIcSOqNMP8FZO9M";     // from BotFather
-String chatId   = "-5142981401";        // from getUpdates
+String botToken = "*************************";     // from BotFather
+String chatId   = "************";        // from getUpdates
 
 // Pins
 const int analogPin   = 34;   // Thermistor ADC pin
